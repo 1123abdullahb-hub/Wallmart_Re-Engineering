@@ -1,0 +1,13 @@
+{
+  "name": "marketly-ecommerce",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev": "npm --prefix server run dev & npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start:server": "npm --prefix server start",
+    "start:client": "npm --prefix client run dev",
+    "docs": "python generate_documents.py",
+    "test:e2e": "cd client && npm exec playwright test"
+  }
+}
