@@ -1,0 +1,7 @@
+PROMPT:
+A)OST
+1.make rpoepr documentation as having all templates and documentation and all giv eproepr usecase swquenc ediagramproeprmake it oaaoe websit eis walmart.com give proepr all modules it shoudl have donot lak eonit make documentation properly do it here  use all keywords including Rollback&more,Pharmacy,HolidayShop,Getit fast Gifting,Toys meal madd easy hosue hold alla giv eme proeprodcumeentation
+B)FST
+here make a classdiagram and other aococird wallmart websitproepordo timake rpoer it include all class and proepr functional module describe in prfessional concise way rpeorly do it
+C)SST
+ now make sst proeprly do ti amek ti detailed transition each even tptorperl it have  API AND COMPOSITION PROEPRLY DO TIPPROPEPORLY MAKE
